@@ -1,0 +1,221 @@
+.section {
+  padding: 4rem 2rem;
+  background-color: var(--bg-cream);
+  text-align: center;
+  position: relative;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.parentsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.parentsBlock {
+  padding: 1rem;
+}
+
+.label {
+  font-family: var(--font-serif);
+  color: var(--text-gold);
+  font-style: italic;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.parentsName {
+  font-family: var(--font-serif);
+  color: var(--text-dark-green);
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.address {
+  font-size: 0.95rem;
+  color: var(--text-dark-green);
+  opacity: 0.8;
+}
+
+.solemnized {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--text-gold-dark);
+  margin: 2rem 0;
+  font-style: italic;
+}
+
+.dateTimeVenue {
+  margin: 3rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.dateBlock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  border-top: 1px solid var(--text-gold);
+  border-bottom: 1px solid var(--text-gold);
+  padding: 1.5rem 0;
+  position: relative;
+}
+
+.dateBlock::before, .dateBlock::after {
+  content: '✻';
+  color: var(--text-gold);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bg-cream);
+  padding: 0 10px;
+}
+
+.dateBlock::before {
+  top: -12px;
+}
+.dateBlock::after {
+  bottom: -12px;
+}
+
+.day, .time {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  color: var(--text-dark-green);
+  letter-spacing: 2px;
+  flex: 1;
+}
+
+.day {
+  text-align: right;
+  border-right: 1px solid var(--text-gold);
+  padding-right: 2rem;
+}
+
+.time {
+  text-align: left;
+  border-left: 1px solid var(--text-gold);
+  padding-left: 2rem;
+}
+
+.dateInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.dateNum {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  color: var(--text-dark-green);
+  line-height: 1;
+  margin-bottom: 0.2rem;
+}
+
+.dateNum sup {
+  font-size: 1.2rem;
+}
+
+.monthYear {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  color: var(--text-dark-green);
+}
+
+.venueBlock {
+  margin-top: 1rem;
+}
+
+.icon {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.venueName {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--text-dark-green);
+  margin-bottom: 0.5rem;
+}
+
+.venueAddress {
+  font-size: 1.1rem;
+  color: var(--text-dark-green);
+  margin-bottom: 1.5rem;
+}
+
+.auspices {
+  border-top: 1px dashed var(--border-gold);
+  border-bottom: 1px dashed var(--border-gold);
+  padding: 1rem 0;
+  margin: 0 auto;
+  max-width: 400px;
+}
+
+.auspicesLabel {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--text-gold);
+  margin-bottom: 0.5rem;
+}
+
+.chapel {
+  font-weight: 600;
+}
+
+.reception {
+  margin: 3rem 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--text-gold-dark);
+}
+
+.compliments {
+  margin-top: 4rem;
+}
+
+.compliments p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--text-gold);
+  margin-bottom: 0.5rem;
+}
+
+.compliments h4 {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--text-dark-green);
+}
+
+@media (max-width: 768px) {
+  .dateBlock {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .day {
+    text-align: center;
+    border-right: none;
+    border-bottom: 1px solid var(--text-gold);
+    padding-right: 0;
+    padding-bottom: 1.5rem;
+  }
+  
+  .time {
+    text-align: center;
+    border-left: none;
+    border-top: 1px solid var(--text-gold);
+    padding-left: 0;
+    padding-top: 1.5rem;
+  }
+}

@@ -1,26 +1,63 @@
-@import "tailwindcss";
-
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-cream: #fcfbf8;
+  --bg-cream-dark: #f0ebd8;
+  --text-dark-green: #2c3e21;
+  --text-gold: #b9935a;
+  --text-gold-dark: #8c6a38;
+  --accent-gold: #d4af37;
+  --accent-green: #4a5d23;
+  --accent-green-light: #7a8e53;
+  --border-gold: rgba(185, 147, 90, 0.4);
+
+  --font-serif: var(--font-playfair), serif;
+  --font-script: var(--font-great-vibes), cursive;
+  --font-body: var(--font-lora), serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-dark-green);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--text-gold-dark);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.script-font {
+  font-family: var(--font-script);
+  font-weight: 400;
+  color: var(--text-gold);
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.5s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
